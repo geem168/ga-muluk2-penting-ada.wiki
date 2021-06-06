@@ -31,6 +31,11 @@ dengan lebih mudah
 * Menyediakan sarana bagi mahasiswa IPB untuk membel buku dengan harga yang
 lebih terjangkau
 
+# **User Analysis**
+* ## **User Story**
+User stories merupakan deskripsi mengenai kebutuhan sistem dalam bentuk bahasa natural yang dapat dengan mudah dipahami oleh end user yang tidak memiliki background TI. 
+User strories Belibukugue dapat dilihat : [ipb.link/user-stories-belibukugue](ipb.link/user-stories-belibukugue)
+
 # **Spesifikasi teknis lingkungan pengembangan**
 1. Software
 * **Framework:** VueJs dan Bootstrap
@@ -47,8 +52,14 @@ lebih terjangkau
 * **Version Control and Collaboration Platform :** Github,Trello
 * **Teknologi :** CSS/HTML,Javascript,danPHP
 
-
-
+# **Hasil dan Pembahasan**
+* ## **Use case Diagram**
+Use-case diagram merupakan model diagram UML yang digunakan untuk menggambarkan requirement fungsional yang diharapkan dari sebuah sistem. Use-case diagram adalah diagram use-case yang digunakan untuk menggambarkan secara ringkas siapa yang menggunakan sistem dan apa saja yang bisa dilakukannya. Use-case class digunakan untuk memodelkan dan menyatakan unit fungsi/layanan yang disediakan oleh sistem (or bagian sistem: subsistem atau class) kepada user. 
+Use-case Diagram Belibukugue dapat dilihat : [ipb.link/use-case-diagram-belibukugue](ipb.link/use-case-diagram-belibukugue)
+* ## **Activity Diagram**
+* ## **Class Diagram**
+* ## **Entity Relationship Diagram**
+* ## **Arsitektur sistem**
 
 
 
