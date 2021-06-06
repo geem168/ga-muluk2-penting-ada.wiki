@@ -54,6 +54,9 @@ User stories merupakan deskripsi mengenai kebutuhan sistem dalam bentuk bahasa n
 
 # **Hasil dan Pembahasan**
 * ## **Use case Diagram**
+
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/geem168-wikiimg/wiki%20img/RPL%20(2).jpg)
+
 Use-case diagram merupakan model diagram UML yang digunakan untuk menggambarkan requirement fungsional yang diharapkan dari sebuah sistem. Use-case diagram adalah diagram use-case yang digunakan untuk menggambarkan secara ringkas siapa yang menggunakan sistem dan apa saja yang bisa dilakukannya. Use-case class digunakan untuk memodelkan dan menyatakan unit fungsi/layanan yang disediakan oleh sistem (or bagian sistem: subsistem atau class) kepada user. 
 * Use-case Diagram Belibukugue dapat dilihat : [ipb.link/use-case-diagram-belibukugue](ipb.link/use-case-diagram-belibukugue)
 
@@ -61,6 +64,9 @@ Use-case diagram merupakan model diagram UML yang digunakan untuk menggambarkan 
 * ## **Class Diagram**
 * ## **Entity Relationship Diagram**
 * ## **Arsitektur Diagram**
+
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/main/ArsitekturDiagramBelibukugue.jpg)
+
 Bahasa gambar yang digunakan dalam bidang arsitektur untuk menerangkan konsep, prinsip , analisir dan komponen termasuk cara kerja maupun petunjuk penggunaannya. 
 * **Berikut adalah ilustrasi arsitektur diagram Belibukugue :** [Diagram arsitektur Belibukugue](https://trello-attachments.s3.amazonaws.com/608ad2c6e744136d674e26ed/1058x626/4bda34c08c468daeb2d26f4387d4d620/ArsitekturDiagramBelibukugue.jpg)
  
@@ -73,19 +79,28 @@ Pada fitur ini terdapat bagian yang merupakan rekomendasi produk/buku untuk saat
 
 Pembeli dapat langsung menuju bagian search untuk mencari buku yang mau dibeli , sehingga dapat langsung mencari produk tersebut.
 
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/geem168-wikiimg/wiki%20img/Search.png)
+
 3. Kategori Produk
 
 Pembeli jadi mudah dalam mencari buku karena telah dikelompokkan berdasarkan semester berapa buku tersebut dipakai. 
+
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/geem168-wikiimg/wiki%20img/Kategori.png)
 
 4. Komentar
 
 Pembeli juga dapat menambahkan komentar agar menjadi saran terbaik untuk pihak "belibukugue" nantinya dalam membangun aplikasi ini.
 
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/geem168-wikiimg/wiki%20img/komentar.png)
+
 5. Hashing Kode order
 
 Pembeli mendapat kode order yang tidak sama agar metode pembayaran dapat dilakukan dengan benar.
 
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/geem168-wikiimg/wiki%20img/hashing.png)
+
 * ## **Fungsi CRUD**
+
 CRUD adalah singkatan dari create, read, update, and delete yang merupakan fungsi fungsi utama yang diimplementasikan dalam aplikasi database. 
 
 * **Pembeli**
