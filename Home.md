@@ -5,7 +5,7 @@
 * KOM 331 | Rekayasa Perangkat Lunak | P1
 * Kelompok 10
 
-# **Dibimbing Oleh : **
+# **Dibimbing Oleh :**
 * Qory Khairunnisa
 * Indah Puspita
 
@@ -16,10 +16,36 @@
 | Muhamad Rian N | G64190097 | Front-end Developer |
 | Irgi Muttaqin Fahrezi | G64190103 | Front-end Developer |
 | Malvin Palevi | G64190120 | UI/UX Reseacher |
- 
 
+# **Latar Belakang**
+> Keberadaan buku dalam lingkungan akademik tidak dapat disangkal lagi sebagai kebutuhan utama bagi mahasiswa IPB University.Namun, pada realitasnya ada yang bertentangan dengan hukum praktik menduplikasi atau membajak buku untuk keperluan mahasiswa IPB University yang kerap melakukan hal serupa dengan membagikan potongan buku atau buku utuh hasil fotokopi.Praktik pembajakan buku sudah sangat marak dilakukan bahkan terkesan terang-terangan. Faktor pemicu bisa jadi karena ketidaktahuan tentang hukum HAKI. Faktor lain yakni persoalan ekonomi individu mahasiswa yang tidak mampu membeli buku versi asli yang harganya jauh lebih mahal, atau buku sudah tidak diterbitkan lagi. Sasaran pembajakan buku biasanya berupa buku karangan ilmiah atau populer.
 
+> Pembajakan ini tetap eksis karena permintaannya cenderung tinggi.Pemerintah Indonesia sudah memiliki peraturan perihal perlindungan buku ini dalam dua undang-undang yaitu UU Nomor 19 tahun 2002 dan UU Nomor 28 Tahun 2014 tentang Hak Cipta. Seorang pencipta memiliki hak-hak tertentu atas hasil karyanya. Hak-hak tersebut antara lain hak ekonomi dan hak moral. Jika mengacu pada pasal tersebut buku palsu dan memfotokopi tanpa seizin penulis atau penerbit adalah tindakan ilegal dan melawan hukum karena penulis atau penerbit tidak mendapatkan hak ekonomi seperti yang diamanatkan oleh UU. Namun pada kenyataannya UU tersebut tak diindahkan oleh produsen sebagai pembuat buku palsu dan mahasiswa sebagai konsumen yang membeli buku tersebut. Banyak oknum yang menjadikan produksi buku palsu ini sebagai mata pencaharian dan berjalin dengan jumlah konsumen yang tidak sedikit. 
 
+> Pendekatan solusi yang terbaik untuk buku bajakan ialah mahasiswa IPB University lebih memilih untuk membeli buku bekas walaupun harganya lebih tinggi dibandingkan buku bajakan agar mahasiswa IPB tetap menjaga perlindungan hak cipta buku. Namun, masalah lain ialah sulitnya mencari penjual buku bekas di sekitaran Kampus IPB University. Maka dari itu, diperlukannya situs jual beli buku bekas online berbasis web agar mahasiswa IPB tidak kesulitan mencari buku bekas untuk menunjang perkuliahan dan tetap menjaga hak cipta buku.
+
+# **Tujuan**
+* Menyediakan sarana bagi mahasiswa IPB agar dapat menemukan buku referensi
+dengan lebih mudah
+* Mengurangi penjualanbuku "bajakan" di sekitar lingkungan kampus IPB
+* Menyediakan sarana bagi mahasiswa IPB untuk membel buku dengan harga yang
+lebih terjangkau
+
+# **Spesifikasi teknis lingkungan pengembangan**
+1. Software
+* **Framework:** VueJs dan Bootstrap
+* **Database:** MySQL
+* **Server:** Apache
+* **TextEditor/IDE:** Visual Studio Code atau SublimeText3
+
+2. Hardware
+* **Ram :** 4gb
+* **Prosesor :** 2.5GHz
+* **Graphiccard :** NvidiaGeForceGT930MX2GB
+
+3. Tech Stack
+* **Version Control and Collaboration Platform :** Github,Trello
+* **Teknologi :** CSS/HTML,Javascript,danPHP
 
 
 
