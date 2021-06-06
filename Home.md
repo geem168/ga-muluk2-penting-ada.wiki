@@ -66,15 +66,48 @@ Bahasa gambar yang digunakan dalam bidang arsitektur untuk menerangkan konsep, p
  
 * ## **Fungsi Utama yang Dikembangkan**
 1.  Welcome Page / Home Page
-Pada fitur ini terdapat bagian yang merupakan rekomendasi produk/buku untuk saat ini istilahnya "penawaran terbaik pada minggu ini" sehingga pembeli dapat tahu mana yang merupakan produk pilihan dari semua produk yang ada
+
+Pada fitur ini terdapat bagian yang merupakan rekomendasi produk/buku untuk saat ini istilahnya "penawaran terbaik pada minggu ini" sehingga pembeli dapat tahu mana yang merupakan produk pilihan dari semua produk yang ada.
+
 2. Pencarian Produk/Buku dengan Keyword
-Pembeli dapat langsung menuju bagian search untuk mencari buku yang mau dibeli , sehingga dapat langsung mencari produk tersebut
+
+Pembeli dapat langsung menuju bagian search untuk mencari buku yang mau dibeli , sehingga dapat langsung mencari produk tersebut.
+
 3. Kategori Produk
+
 Pembeli jadi mudah dalam mencari buku karena telah dikelompokkan berdasarkan semester berapa buku tersebut dipakai. 
+
 4. Komentar
+
 Pembeli juga dapat menambahkan komentar agar menjadi saran terbaik untuk pihak "belibukugue" nantinya dalam membangun aplikasi ini.
+
 5. Hashing Kode order
+
 Pembeli mendapat kode order yang tidak sama agar metode pembayaran dapat dilakukan dengan benar.
+
+* ## **Fungsi CRUD**
+CRUD adalah singkatan dari create, read, update, and delete yang merupakan fungsi fungsi utama yang diimplementasikan dalam aplikasi database. 
+
+* **Pembeli**
+
+| Data Entity/ Domain Class | CRUD | Verified Use Case |
+| ------------------------- | ---- | ----------------- |
+| Pembeli | Create | Membuat akun belibukugue, daftar orderan. Mengonfirmasi pembayaran. Meninggalkan komentar. |
+|         | Read | Look up kategori buku yang hendak dibeli , Melihat daftar order, Crosscheck pembayaran yang telah dikonfirmasi. |
+| | Update | Mengganti/mengubah daftar orderan, Mengubah kuantitas buku yang dibeli , Mengubah informasi pribadi / informasi login. | 
+| | Delete | Menghapus daftar order. |
+
+* **Penjual / Admin Belibukugue**
+
+| Data Entity/ Domain Class | CRUD | Verified Use Case |
+| ------------------------- | ---- | ----------------- |
+| Admin/Penjual | Create | Membuat/menambahkan buku baru yang ingin dijual. Membuat / membalas komentar pembeli. Membuat potongan harga & diskon pada setiap buku. Membuat harga perbuku & rating penjualan | 
+|  | Read | Melihat cart pembeli, detail order , kategori buku yang dijual, komentar dari pembeli, melihat informasi login , informasi pembayaran , & detail produk. | 
+|  | Update | Mengubah kategori buku, order id pembayaran, potongan harga ,rating penjualan buku, gambar buku , & detail produk. | 
+|  | Delete | Menghapus daftar order, komentar jahat, akun pembeli, produk buku, potongan harga, &  pembayaran yang telah dikonfirmasi. | 
+
+
+ 
 
 
 
