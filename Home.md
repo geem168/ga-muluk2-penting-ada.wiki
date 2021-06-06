@@ -1,6 +1,11 @@
 # **Belibukugue**
 > Belibukugue adalah sebuah situs jual beli online yang melayani pembelian buku bekas di kalangan mahasiswa Ilmu Komputer IPB . Situs ini dapat membantu mahasiswa dalam mencari buku yang dibutuhkan dalam pembelajaran dengan harga yang ekonomis tanpa melanggar hak cipta. Belibukugue melayani pembelian dari proses pemesanan hingga proses pembayaran.
 
+* **Link Aplikasi Belibukugue**
+ 
+[http://belibukugue.epizy.com/](Belibukugue)
+
+
 # **Laporan Akhir Projek**
 * KOM 331 | Rekayasa Perangkat Lunak | P1
 * Kelompok 10
@@ -38,7 +43,7 @@ User stories merupakan deskripsi mengenai kebutuhan sistem dalam bentuk bahasa n
 
 # **Spesifikasi teknis lingkungan pengembangan**
 1. Software
-* **Framework:** VueJs dan Bootstrap
+* **Framework:** Bootstrap
 * **Database:** MySQL
 * **Server:** Apache
 * **TextEditor/IDE:** Visual Studio Code atau SublimeText3
@@ -50,9 +55,10 @@ User stories merupakan deskripsi mengenai kebutuhan sistem dalam bentuk bahasa n
 
 3. Tech Stack
 * **Version Control and Collaboration Platform :** Github,Trello
-* **Teknologi :** CSS/HTML,Javascript,danPHP
+* **Teknologi :** CSS/HTML dan PHP
 
 # **Hasil dan Pembahasan**
+
 * ## **Use case Diagram**
 
 ![](https://github.com/geem168/ga-muluk2-penting-ada/blob/geem168-wikiimg/wiki%20img/RPL%20(2).jpg)
@@ -61,6 +67,11 @@ Use-case diagram merupakan model diagram UML yang digunakan untuk menggambarkan 
 * Use-case Diagram Belibukugue dapat dilihat : [ipb.link/use-case-diagram-belibukugue](ipb.link/use-case-diagram-belibukugue)
 
 * ## **Activity Diagram**
+
+Activity Diagram atau Diagram aktivitas adalah bentuk visual dari alur kerja yang berisi aktivitas dan tindakan, yang juga dapat berisi pilihan, atau pengulangan. Dalam Unified Modeling Language(UML), diagram aktivitas dibuat untuk menjelaskan aktivitas komputer maupun alur aktivitas dalam organisasi. Selain itu diagram aktivitas juga menggambarkan alur kontrol secara garis besar.
+
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/49934e5770a1a7eb5a9d8502155d1252494fa1a3/activity%20diagram.jpg)
+
 * ## **Class Diagram**
 * ## **Entity Relationship Diagram**
 * ## **Arsitektur Diagram**
@@ -72,6 +83,8 @@ Bahasa gambar yang digunakan dalam bidang arsitektur untuk menerangkan konsep, p
  
 * ## **Fungsi Utama yang Dikembangkan**
 1.  Welcome Page / Home Page
+
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/49934e5770a1a7eb5a9d8502155d1252494fa1a3/welcom.png)
 
 Pada fitur ini terdapat bagian yang merupakan rekomendasi produk/buku untuk saat ini istilahnya "penawaran terbaik pada minggu ini" sehingga pembeli dapat tahu mana yang merupakan produk pilihan dari semua produk yang ada.
 
@@ -121,8 +134,17 @@ CRUD adalah singkatan dari create, read, update, and delete yang merupakan fungs
 |  | Update | Mengubah kategori buku, order id pembayaran, potongan harga ,rating penjualan buku, gambar buku , & detail produk. | 
 |  | Delete | Menghapus daftar order, komentar jahat, akun pembeli, produk buku, potongan harga, &  pembayaran yang telah dikonfirmasi. | 
 
+* ## **Hasil Implementasi**
 
- 
+* **Screenshot Sistem**
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/afd5e9a42f0cb90b6b1e14bcd5db5ccb1f26f220/1.png)
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/afd5e9a42f0cb90b6b1e14bcd5db5ccb1f26f220/2.png)
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/afd5e9a42f0cb90b6b1e14bcd5db5ccb1f26f220/5.png)
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/afd5e9a42f0cb90b6b1e14bcd5db5ccb1f26f220/6.png)
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/afd5e9a42f0cb90b6b1e14bcd5db5ccb1f26f220/7.png)
 
-
-
+* ## **Saran Pengembangan Selanjutnya**
+1. Tracking System 
+2. Mencakup seluruh warga IPB diseluruh jurusan
+3. Pengembangan berbasis Mobile
+4. Penambahan Fitur Poin Belanja
