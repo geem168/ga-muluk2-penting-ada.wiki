@@ -79,6 +79,9 @@ Activity Diagram atau Diagram aktivitas adalah bentuk visual dari alur kerja yan
 ![](https://github.com/geem168/ga-muluk2-penting-ada/blob/90c841e450d15319e8e0074012c8d6020f03542c/class%20diagram.png)
 
 * ## **Entity Relationship Diagram**
+
+![](https://github.com/geem168/ga-muluk2-penting-ada/blob/083fdb0e457d63ac6965f148f31331559ceffbdb/erd.png)
+
 * ## **Arsitektur Diagram**
 
 ![](https://github.com/geem168/ga-muluk2-penting-ada/blob/main/ArsitekturDiagramBelibukugue.jpg)
