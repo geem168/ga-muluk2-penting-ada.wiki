@@ -84,6 +84,7 @@ Activity Diagram atau Diagram aktivitas adalah bentuk visual dari alur kerja yan
 
 * ## **Arsitektur Diagram**
 
+
 ![](https://github.com/geem168/ga-muluk2-penting-ada/blob/main/ArsitekturDiagramBelibukugue.jpg)
 
 Bahasa gambar yang digunakan dalam bidang arsitektur untuk menerangkan konsep, prinsip , analisir dan komponen termasuk cara kerja maupun petunjuk penggunaannya. 
